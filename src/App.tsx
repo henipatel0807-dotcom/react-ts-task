@@ -1,7 +1,5 @@
 import { useState } from "react";
 import AuthPopup from "./Authpopup";
-
-
 import Dashboard from "./Dashboard";
 
 function App() {
